@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galaxy - AI Chat</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="pcb-bg">
+    <div class="chat-container">
+        <header class="chat-header">
+            <h1>GALAXY AI</h1>
+            <button class="btn-icon" onclick="goToProfile()">👤</button>
+        </header>
+        
+        <div id="chatMessages" class="chat-messages"></div>
+        
+        <div class="chat-input-container">
+            <button class="btn-icon" onclick="captureImage()" title="Capture Image">📷</button>
+            <button class="btn-icon" onclick="document.getElementById('fileInput').click()" title="Upload Image">📁</button>
+            <input type="file" id="fileInput" accept="image/*" class="hidden" onchange="handleFileUpload(event)">
+            <input type="text" id="userInput" placeholder="Ask me anything..." class="chat-input">
+            <button class="btn-icon btn-send" onclick="sendMessage()">➤</button>
+        </div>
+        
+        <video id="cameraPreview" class="camera-preview hidden" autoplay></video>
+        <canvas id="captureCanvas" class="hidden"></canvas>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

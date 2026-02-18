@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galaxy - Camera Permission</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="pcb-bg">
+    <div class="container">
+        <div class="permission-card">
+            <div class="icon-large">📷</div>
+            <h1>Camera Access Required</h1>
+            <p class="permission-text">
+                Galaxy needs access to your camera to enable visual AI features, 
+                allowing you to capture and analyze images for enhanced interactions.
+            </p>
+            <ul class="feature-list">
+                <li>📸 Capture images for AI analysis</li>
+                <li>🔍 Visual question answering</li>
+                <li>🛡️ Your privacy is protected</li>
+            </ul>
+            <button class="btn btn-primary" onclick="requestCameraPermission()">Grant Camera Access</button>
+            <button class="btn btn-secondary" onclick="skipPermission()">Skip for Now</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

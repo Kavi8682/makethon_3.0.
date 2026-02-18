@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galaxy - Login</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="pcb-bg">
+    <div class="container">
+        <div class="auth-card">
+            <h1 class="logo">GALAXY</h1>
+            <p class="tagline">Next-Gen AI Platform</p>
+            
+            <div class="auth-options">
+                <button class="btn btn-gmail" onclick="loginWithGmail()">
+                    <span class="icon">📧</span>
+                    Continue with Gmail
+                </button>
+                
+                <div class="divider">
+                    <span>OR</span>
+                </div>
+                
+                <div class="phone-auth">
+                    <input type="tel" id="phoneNumber" placeholder="Enter phone number" class="input-field">
+                    <button class="btn btn-primary" onclick="sendOTP()">Send OTP</button>
+                </div>
+                
+                <div id="otpSection" class="otp-section hidden">
+                    <input type="text" id="otpCode" placeholder="Enter OTP" class="input-field">
+                    <button class="btn btn-primary" onclick="verifyOTP()">Verify & Login</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

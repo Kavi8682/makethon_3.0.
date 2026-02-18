@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galaxy - Profile</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="pcb-bg">
+    <div class="container">
+        <div class="profile-card">
+            <button class="btn-back" onclick="goToChat()">← Back to Chat</button>
+            <h1>User Profile</h1>
+            
+            <div class="profile-form">
+                <div class="form-group">
+                    <label>Name</label>
+                    <input type="text" id="userName" placeholder="Enter your name" class="input-field">
+                </div>
+                
+                <div class="form-group">
+                    <label>Date of Birth</label>
+                    <input type="date" id="userDOB" class="input-field">
+                </div>
+                
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" id="userPhone" placeholder="Enter phone number" class="input-field">
+                    <button class="btn btn-secondary" onclick="verifyPhone()">Verify Phone</button>
+                </div>
+                
+                <div id="phoneOtpSection" class="otp-section hidden">
+                    <input type="text" id="phoneOtp" placeholder="Enter OTP" class="input-field">
+                    <button class="btn btn-primary" onclick="verifyPhoneOTP()">Verify OTP</button>
+                </div>
+                
+                <button class="btn btn-primary" onclick="saveProfile()">Save Profile</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
